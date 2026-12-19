@@ -1,0 +1,23 @@
+{
+  "misplaced_durations_fixed": [
+    "Louis C.K. 2017",
+    "Louis C.K.: Hilarious",
+    "Louis C.K.: Live at the Comedy Store"
+  ],
+  "duplicates_removed": 1,
+  "duplicate_titles_removed": [
+    "Consequences"
+  ],
+  "near_duplicates_kept": [],
+  "date_added_missing_after_parse": 10,
+  "date_added_unparseable": 0,
+  "filled_with_unknown": {
+    "director": 2634,
+    "cast": 825,
+    "country": 831,
+    "rating": 7
+  },
+  "duration_missing_after_fix": 0,
+  "rows_raw": 8807,
+  "rows_clean": 8806
+}

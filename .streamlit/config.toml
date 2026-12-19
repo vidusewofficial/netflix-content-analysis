@@ -1,0 +1,38 @@
+# Netflix-inspired dark theme for the dashboard (locked dark appearance).
+[theme]
+base = "dark"
+primaryColor = "#E50914"
+backgroundColor = "#141414"
+secondaryBackgroundColor = "#1F1F1F"
+textColor = "#F5F5F1"
+borderColor = "#2E2E2E"
+linkColor = "#FF4D55"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap"
+baseRadius = "10px"
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 800
+chartCategoricalColors = ["#E50914", "#F6A5AB", "#B3B3B3", "#FFB020", "#5DA9E9"]
+dataframeHeaderBackgroundColor = "#2A0A0C"
+dataframeHeaderTextColor = "#F5F5F1"
+dataframeBorderColor = "#2E2E2E"
+paddingTop = "1.5rem"
+
+[theme.sidebar]
+backgroundColor = "#0B0B0B"
+secondaryBackgroundColor = "#1A1A1A"
+textColor = "#F5F5F1"
+borderColor = "#262626"
+primaryColor = "#E50914"
+linkColor = "#FF4D55"
+codeBackgroundColor = "#1A1A1A"
+codeTextColor = "#F5F5F1"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
