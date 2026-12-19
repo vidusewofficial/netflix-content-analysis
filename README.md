@@ -7,6 +7,8 @@
 ![Plotly](https://img.shields.io/badge/Plotly-interactive-3F4F75?logo=plotly&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-FF4B4B?logo=streamlit&logoColor=white)
 
+Explore the interactive Netflix Content Analysis dashboard:
+https://netflix-content-analysis-vidusew.streamlit.app/
 ![Dashboard overview](dashboard/screenshots/overview.png)
 
 ---
